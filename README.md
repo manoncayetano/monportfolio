@@ -17,3 +17,7 @@ Les mockups des projets sont actuellement réalisés en HTML/CSS pour que le sit
 
 ## Publication GitHub
 Mettre `index.html`, `project-no-tricks.html`, `style.css`, `script.js` et `assets/` à la racine du repository puis activer GitHub Pages sur `main / root`.
+
+
+## Logo
+Le favicon et le logo de navigation utilisent le Perroquet : https://manoncayetano.github.io/portfolio/media/perroquet.svg
