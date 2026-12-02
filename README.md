@@ -1,23 +1,23 @@
-# Portfolio Manon Cayetano — V4
+# Portfolio — Manon Cayetano
 
-Version volontairement beaucoup plus proche de la capture de référence :
-- navbar noire flottante en pilule
-- hero blanc avec portrait circulaire/orange
-- gros titre éditorial
-- section Services noire avec cartes arrondies
-- projets sous forme de grandes previews visuelles
-- orange comme accent principal
-- timeline
-- grande citation / philosophie
-- CTA final très graphique
+Portfolio personnel en HTML/CSS/JavaScript.
 
-## À remplacer
-Le hero n’utilise volontairement aucune photo : le portrait est remplacé par un monogramme graphique `MC.` intégré en HTML/CSS.
-Les mockups des projets sont actuellement réalisés en HTML/CSS pour que le site fonctionne immédiatement sur GitHub Pages.
+## Pages
+- `index.html` : accueil / portfolio
+- `project-no-tricks.html` : étude de cas complète NO.TRICKS
 
-## Publication GitHub
-Mettre `index.html`, `project-no-tricks.html`, `style.css`, `script.js` et `assets/` à la racine du repository puis activer GitHub Pages sur `main / root`.
+## NO.TRICKS
+La page projet est structurée comme une étude de cas avec :
+- vue d'ensemble
+- problématique
+- recherche
+- concept
+- architecture du parcours
+- charte graphique
+- UI / UX
+- résultat
+- galerie visuelle
 
+Un sommaire sticky permet d'accéder directement à chaque étape.
 
-## Logo
-Le favicon et le logo de navigation utilisent le Perroquet : https://manoncayetano.github.io/portfolio/media/perroquet.svg
+Les visuels de démonstration sont dans `assets/no-tricks/` et peuvent être remplacés par les captures finales du projet en conservant les mêmes emplacements.
