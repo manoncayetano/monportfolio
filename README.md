@@ -1,19 +1,19 @@
-# Portfolio — Manon Cayetano
+# Portfolio Manon Cayetano — V4
 
-Portfolio statique HTML/CSS/JavaScript, pensé pour GitHub Pages.
+Version volontairement beaucoup plus proche de la capture de référence :
+- navbar noire flottante en pilule
+- hero blanc avec portrait circulaire/orange
+- gros titre éditorial
+- section Services noire avec cartes arrondies
+- projets sous forme de grandes previews visuelles
+- orange comme accent principal
+- timeline
+- grande citation / philosophie
+- CTA final très graphique
 
-## Fichiers
-- `index.html` : accueil
-- `project-no-tricks.html` : étude de cas détaillée
-- `style.css` : design responsive
-- `script.js` : animations et navigation mobile
-- `assets/` : futurs visuels
+## À remplacer
+Le hero n’utilise volontairement aucune photo : le portrait est remplacé par un monogramme graphique `MC.` intégré en HTML/CSS.
+Les mockups des projets sont actuellement réalisés en HTML/CSS pour que le site fonctionne immédiatement sur GitHub Pages.
 
-## GitHub Pages
-1. Crée un repository public.
-2. Ajoute les fichiers à la racine.
-3. `Settings` → `Pages`.
-4. `Deploy from a branch` → `main` → `/ (root)`.
-5. Enregistre.
-
-Remplace ensuite les mockups CSS par tes vrais visuels dans `assets/` et adapte l'adresse e-mail.
+## Publication GitHub
+Mettre `index.html`, `project-no-tricks.html`, `style.css`, `script.js` et `assets/` à la racine du repository puis activer GitHub Pages sur `main / root`.
