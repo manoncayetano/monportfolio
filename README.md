@@ -1,14 +1,15 @@
-# Portfolio Manon — V9
+# Portfolio Manon Cayetano
 
-Portfolio HTML/CSS/JavaScript sans React ni TypeScript.
+Portfolio HTML/CSS/JavaScript.
 
-Études de cas :
-- NO.TRICKS
-- DRYUP
-- AIRUP
-- GIANTIS
-- OUT OF SCHOOL
-- ERA
-- TORSCH
+## Pages projets
+- NO.TRICKS : recherche utilisateur + product/UI/UX
+- TORsch : direction artistique / dadaïsme
+- DRYUP : charte graphique + premier design system
+- AIR UP : accessibilité + adaptation téléphone / montre
+- ERA : adaptation d’un jeu de cartes de football en jeu en ligne, graphisme + accessibilité
+- OUT OF SCHOOL : recherche utilisateur + conclusions
+- RESPIRE : recherche utilisateur autour du burn-out
+- GIANTIS : expérimentation IA avec Midjourney + ChatGPT
 
-Chaque page projet comprend un sommaire cliquable, les étapes du projet, une partie charte graphique, des emplacements pour les captures et une conclusion.
+Les blocs « Visuel à intégrer » sont volontairement prêts à recevoir les vraies captures Figma, planches et résultats.
