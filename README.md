@@ -13,3 +13,6 @@ Portfolio HTML/CSS/JavaScript.
 - GIANTIS : expérimentation IA avec Midjourney + ChatGPT
 
 Les blocs « Visuel à intégrer » sont volontairement prêts à recevoir les vraies captures Figma, planches et résultats.
+
+
+Version 13 : projet B2P — Intranet retiré de la home ; NATOS conservé avec le statut « EN COURS ».
